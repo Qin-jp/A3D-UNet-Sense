@@ -1,0 +1,23 @@
+{
+    "plot": {
+        "enable_plot": 0,
+        "log_path": "./checkpoints/exp56/train_log.pt"
+    },
+    "val": {
+        "val_exp_dir": "./checkpoints/exp57",
+        "checkpoint_path": "./checkpoints/exp57/best_model.pth",
+        "use_train_loader": 0,
+        "val_batch_size": 8,
+        "num_workers": 4,
+        "val_only": 1,
+        "max_manhattan_dist": 0,
+        "threshold": 0.5,
+        "val_datafilenames": [
+            "syth_data_amp_pred_val_20251118.pt"
+        ],
+        "val_datafilenames_note":["syth_data_val.pt"]
+    },
+    "val_loss": {
+        "use_focal": 0
+    }
+}

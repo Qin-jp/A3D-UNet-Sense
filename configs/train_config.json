@@ -1,0 +1,41 @@
+{
+    "envnet": {
+        "hidden_width": 7,
+        "factorization": 0,
+        "factorization_num": 2,
+        "anchor_num": 1,
+        "use_pointcloud_pred": 0,
+        "enable_amp_pred": 1,
+        "enable_phase_head": 0
+    },
+    "dataloader": {
+        "batch_size": 32,
+        "num_workers": 4,
+        "val_only": 0,
+        "data_filenames": [
+            "syth_data_amp_pred_train_20251118.pt",
+            "syth_data_amp_pred_val_20251118.pt",
+            "syth_data_amp_pred_val_20251118.pt"
+        ],
+        "data_filenames_backup": [
+            "syth_data_train.pt",
+            "syth_data_val.pt",
+            "syth_data_val.pt"
+        ],
+        "use_log_input": 0
+    },
+    "loss": {
+        "use_focal": 1,
+        "loss_type": "anchor"
+    },
+    "train": {
+        "lr": 1e-4,
+        "epochs": 200,
+        "checkpoint_dir": "./checkpoints/exp56",
+        "resume": 1,
+        "save_interval": 10,
+        "weight_decay": 1e-4,
+        "noise_bound": 1
+    },
+    "device": "cuda:1"
+}
