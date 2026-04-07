@@ -4,13 +4,14 @@ A **3D UNet-based framework** for sensing and signal processing.
 
 ---
 
-## 1. Environment Setup
+## 1. Environment Setup and Data Preparation
 
 It is highly recommended to use an **independent virtual environment** (e.g., `venv` or `conda`) to avoid dependency conflicts and use the requirements.txt to create your venv.
 
 ```bash
 pip install -r requirements.txt
 ```
+To create a custom dataset, run DataGen/SynthesisDataGen.py followed by DataGen/TargetDataGen.py. You can adjust parameters such as Rx_num (number of samples) and max_scatterer_num (maximum number of scatterers) to suit your needs.
 ## 2. Training
 
 ### 1. Data Preparation
